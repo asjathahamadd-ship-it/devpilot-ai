@@ -4,6 +4,9 @@ updates:
     directory: /
     schedule:
       interval: monthly
+    ignore:
+      # Another package needs this version, so updating it alone breaks "npm ci".
+      - dependency-name: '@electric-sql/pglite'
     groups:
       minor:
         update-types: [minor, patch]
