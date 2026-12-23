@@ -1,0 +1,17 @@
+name: Something is wrong
+description: A wrong result, an error or a broken screen
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Text that causes it
+      description: The stack trace, code or diff. Remove keys, names and anything private first.
+      render: text
+  - type: input
+    attributes:
+      label: Browser and device
