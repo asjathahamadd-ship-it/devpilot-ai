@@ -29,7 +29,7 @@
     "@babel/parser": "^8.1.9",
     "@electric-sql/pglite": "^0.2.17",
     "@fontsource/b612": "^5.3.1",
-    "@fontsource/commit-mono": "^5.3.1",
+    "@fontsource/commit-mono": "^6.0.1",
     "@hono/node-server": "^2.1.13",
     "@netlify/database": "^2.0.6",
     "dompurify": "^3.5.2",
